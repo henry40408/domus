@@ -8,7 +8,7 @@ require (
 	github.com/brutella/dnssd v1.2.14
 	github.com/coder/websocket v1.8.15
 	golang.org/x/crypto v0.59.0
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
